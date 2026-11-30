@@ -4498,6 +4498,55 @@
       "status": "ok",
       "source_hash": "c9cec98af5efe830",
       "retrieval": "tavily"
+    },
+    {
+      "date": "2026-11-30",
+      "field": "ltcg_pct",
+      "value": 12.5,
+      "status": "ok",
+      "source_hash": "32f31a174478399f",
+      "retrieval": "tavily"
+    },
+    {
+      "date": "2026-11-30",
+      "field": "stcg_pct",
+      "value": 20.0,
+      "status": "ok",
+      "source_hash": "3fdd0f0c873ba070",
+      "retrieval": "tavily"
+    },
+    {
+      "date": "2026-11-30",
+      "field": "ltcg_holding_months",
+      "value": 12,
+      "status": "ok",
+      "source_hash": "040a3fcec6049110",
+      "retrieval": "tavily"
+    },
+    {
+      "date": "2026-11-30",
+      "field": "ltcg_exemption_inr",
+      "value": 125000.0,
+      "status": "ok",
+      "source_hash": "9c2144a5d92a58df",
+      "retrieval": "tavily"
+    },
+    {
+      "date": "2026-11-30",
+      "field": "rbi_cpi_projection_pct",
+      "value": 4.5,
+      "status": "ok",
+      "source_hash": "c467dda9fae42e43",
+      "retrieval": "tavily",
+      "target_fy": "FY2026-27"
+    },
+    {
+      "date": "2026-11-30",
+      "field": "india_10y_yield_pct",
+      "value": 7.261,
+      "status": "ok",
+      "source_hash": "eede6c6c7197ff24",
+      "retrieval": "tavily"
     }
   ]
 }
