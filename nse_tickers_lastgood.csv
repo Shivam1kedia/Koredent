@@ -183,6 +183,7 @@ ARCHIDPLY,Archidply Industries Limited,NSE,INE877I01016
 ARCHIES,Archies Limited,NSE,INE731A01020
 ARCIL,Asset Reconstruction Company (India) Limited,NSE,INE148G01016
 ARCL,ARCL Organics Limited,NSE,INE372M01010
+ARCOTECH,Arcotech Limited,NSE,INE574I01035
 ARDEE,Ardee Industries Limited,NSE,INE0XNF01022
 ARE&M,Amara Raja Energy & Mobility Limited,NSE,INE885A01032
 ARENTERP,Rajdarshan Industries Limited,NSE,INE610C01014
@@ -399,7 +400,6 @@ BOMDYEING,Bombay Dyeing & Mfg Company Limited,NSE,INE032A01023
 BONDADA,Bondada Engineering Limited,NSE,INE0Q8P01029
 BONFIG,Bonfiglioli Transmissions Limited,NSE,INE28SO01013
 BONLON,Bonlon Industries Limited,NSE,INE0B9A01018
-BONLON-RE,Bonlon Industries Limited-RE,NSE,INE0B9A20018
 BORANA,Borana Weaves Limited,NSE,INE16SF01016
 BOROLTD,Borosil Limited,NSE,INE02PY01013
 BORORENEW,BOROSIL RENEWABLES LIMITED,NSE,INE666D01022
@@ -913,6 +913,7 @@ GUJAPOLLO,Gujarat Apollo Industries Limited,NSE,INE826C01016
 GUJENERGY,GUJARAT ENERGY LIMITED,NSE,INE844O01030
 GUJRAFFIA,Gujarat Raffia Industries Limited,NSE,INE610B01024
 GUJTHEM,Gujarat Themis Biosyn Limited,NSE,INE942C01045
+GUJVICTORY,Gujarat Victory Forgings Limited,NSE,INE2CH301028
 GULFOILLUB,Gulf Oil Lubricants India Limited,NSE,INE635Q01029
 GULFPETRO,GP Petroleums Limited,NSE,INE586G01017
 GULPOLY,Gulshan Polyols Limited,NSE,INE255D01024
@@ -984,7 +985,6 @@ HINDCOPPER,Hindustan Copper Limited,NSE,INE531E01026
 HINDOILEXP,Hindustan Oil Exploration Company Limited,NSE,INE345A01011
 HINDPETRO,Hindustan Petroleum Corporation Limited,NSE,INE094A01015
 HINDUNILVR,Hindustan Unilever Limited,NSE,INE030A01027
-HINDWAREAP,Hindware Home Innovation Limited,NSE,INE05AN01011
 HINDZINC,Hindustan Zinc Limited,NSE,INE267A01025
 HIRECT,Hirect Limited,NSE,INE835D01023
 HISARMETAL,Hisar Metal Industries Limited,NSE,INE598C01011
@@ -1051,6 +1051,7 @@ IMFA,Indian Metals & Ferro Alloys Limited,NSE,INE919H01018
 IMPAL,India Motor Parts and Accessories Limited,NSE,INE547E01014
 IMPEXFERRO,Impex Ferro Tech Limited,NSE,INE691G01015
 INA,Insolation Energy Limited,NSE,INE0LGX01024
+INCRDFIN,InCred Holdings Limited,NSE,INE732W01014
 INCREDIBLE,INCREDIBLE INDUSTRIES LIMITED,NSE,INE452L01012
 INDBANK,Indbank Merchant Banking Services Limited,NSE,INE841B01017
 INDGN,Indegene Limited,NSE,INE065X01017
@@ -1098,6 +1099,7 @@ INOXINDIA,INOX India Limited,NSE,INE616N01034
 INOXWIND,Inox Wind Limited,NSE,INE066P01011
 INSECTICID,Insecticides (India) Limited,NSE,INE070I01018
 INSPIRISYS,Inspirisys Solutions Limited,NSE,INE020G01017
+INTEGRIS,Integris Medtech Limited,NSE,INE05GT01023
 INTELLECT,Intellect Design Arena Limited,NSE,INE306R01017
 INTENTECH,Intense Technologies Limited,NSE,INE781A01025
 INTERARCH,Interarch Building Solutions Limited,NSE,INE00M901026
@@ -1468,6 +1470,7 @@ MEDICO,Medico Remedies Limited,NSE,INE630Y01024
 MEDPLUS,Medplus Health Services Limited,NSE,INE804L01022
 MEESHO,Meesho Limited,NSE,INE0VDM01015
 MEGASTAR,Megastar Foods Limited,NSE,INE00EM01016
+MEHTAHITEC,Mehta Hitech Industries Limited,NSE,INE1FZX01016
 MEIL,Mangal Electrical Industries Limited,NSE,INE0PKD01011
 MELSTAR,Melstar Information Technologies Limited,NSE,INE817A01050
 MENNPIS,Menon Pistons Limited,NSE,INE650G01029
@@ -1488,6 +1491,7 @@ MICEL,MIC Electronics Limited,NSE,INE287C01037
 MIDHANI,Mishra Dhatu Nigam Limited,NSE,INE099Z01011
 MIDWESTLTD,Midwest Limited,NSE,INE0XAD01024
 MIIL,Meghna Infracon Infrastructure Limited,NSE,INE898Q01015
+MILEGEARS,Milestone Gears Limited,NSE,INE1V5E01021
 MILKYMIST,Milky Mist Dairy Food Limited,NSE,INE00IT01020
 MINALIND,Minal Industries Limited,NSE,INE097E01028
 MINDACORP,Minda Corporation Limited,NSE,INE842C01021
@@ -1495,7 +1499,6 @@ MINDTECK,Mindteck (India) Limited,NSE,INE110B01017
 MIRZAINT,Mirza International Limited,NSE,INE771A01026
 MITCON,MITCON Consultancy & Engineering Services Limited,NSE,INE828O01033
 MITSU,Mitsu Chem Plast Limited,NSE,INE317V01016
-MITTAL,Mittal Life Style Limited,NSE,INE997Y01027
 MKEXIM,M.K. Exim (India) Limited,NSE,INE227F01010
 MKJEWELS,M. K. Sons Fine Jewels Limited,NSE,INE2IXO01012
 MKPL,M K Proteins Limited,NSE,INE964W01021
@@ -2317,6 +2320,7 @@ TAKE,TAKE Limited,NSE,INE142I01023
 TALBROAUTO,Talbros Automotive Components Limited,NSE,INE187D01029
 TAMBOLIIN,Tamboli Industries Limited,NSE,INE864J01012
 TANAA,Taneja Aerospace & Aviation Limited,NSE,INE692C01020
+TANFACIND,Tanfac Industries Limited,NSE,INE639B01023
 TANLA,Tanla Platforms Limited,NSE,INE483C01032
 TARACHAND,Tara Chand InfraLogistic Solutions Limited,NSE,INE555Z01020
 TARAPUR,Tarapur Transformers Limited,NSE,INE747K01017
@@ -2378,6 +2382,7 @@ THOMASCOTT,Thomas Scott (India) Limited,NSE,INE480M01011
 THYROCARE,Thyrocare Technologies Limited,NSE,INE594H01019
 TI,Tilaknagar Industries Limited,NSE,INE133E01013
 TICL,Twamev Construction and Infrastructure Limited,NSE,INE388G01026
+TIERAMET,Tieramet Limited,NSE,INE2S5801018
 TIGERLOGS,Tiger Logistics (India) Limited,NSE,INE906O01029
 TIIL,Technocraft Industries (India) Limited,NSE,INE545H01011
 TIINDIA,Tube Investments of India Limited,NSE,INE974X01010
@@ -2395,6 +2400,7 @@ TIRUPATIFL,Tirupati Forge Limited,NSE,INE319Y01024
 TITAGARH,TITAGARH RAIL SYSTEMS LIMITED,NSE,INE615H01020
 TITAN,Titan Company Limited,NSE,INE280A01028
 TMB,Tamilnad Mercantile Bank Limited,NSE,INE668A01016
+TMCINDIA,TMC Transformers (India) Limited,NSE,INE1EKW01013
 TMCV,Tata Motors Limited,NSE,INE1TAE01010
 TMPV,Tata Motors Passenger Vehicles Limited,NSE,INE155A01022
 TNPETRO,Tamilnadu PetroProducts Limited,NSE,INE148A01019
@@ -2416,6 +2422,7 @@ TRANSPEK,Transpek Industry Limited,NSE,INE687A01016
 TRANSRAILL,Transrail Lighting Limited,NSE,INE454P01035
 TRANSWORLD,TRANSWORLD SHIPPING LINES LIMITED,NSE,INE757B01015
 TRAVELFOOD,Travel Food Services Limited,NSE,INE103V01028
+TRAVELPLUS,Travelstack Tech Limited,NSE,INE077301021
 TREEHOUSE,Tree House Education & Accessories Limited,NSE,INE040M01013
 TREJHARA,TREJHARA SOLUTIONS LIMITED,NSE,INE00CA01015
 TREL,Transindia Real Estate Limited,NSE,INE0O3901029
@@ -2517,6 +2524,7 @@ VENTIVE,Ventive Hospitality Limited,NSE,INE781S01027
 VENUSPIPES,Venus Pipes & Tubes Limited,NSE,INE0JA001018
 VENUSREM,Venus Remedies Limited,NSE,INE411B01019
 VERANDA,Veranda Learning Solutions Limited,NSE,INE0IQ001011
+VERITASFIN,Veritas Finance Limited,NSE,INE448U01011
 VERTOZ,Vertoz Limited,NSE,INE188Y01031
 VESUVIUS,Vesuvius India Limited,NSE,INE386A01023
 VETO,Veto Switchgears And Cables Limited,NSE,INE918N01018

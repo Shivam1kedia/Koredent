@@ -152,7 +152,6 @@ ticker,name,exchange,yf_symbol
 506579.BO,ORIENTAL CARBON & CHEMICALS LT,BSE,OCCL.BO
 506605.BO,POLYCHEM LTD.,BSE,POLYCHEM.BO
 506640.BO,GUJCHEM DISTILLERS INDIA LTD.,BSE,GUJCMDS.BO
-506854.BO,TANFAC INDUSTRIES LTD.,BSE,TANFACIND.BO
 506858.BO,GUJARAT PETROSYNTHESE LTD.,BSE,GUJPETR.BO
 506906.BO,Saptak Chem And Business Limit,BSE,SCBL.BO
 506935.BO,CONTINENTAL CHEMICALS LTD.,BSE,CONTCHM.BO
@@ -1649,6 +1648,7 @@ ticker,name,exchange,yf_symbol
 542863.BO,Aditya Birla Sun Life Mutual F,BSE,ABSLBANETF.BO
 542865.BO,Anuroop Packaging Limited,BSE,ANUROOP.BO
 542866.BO,COLAB CLOUD PLATFORMS LIMITED,BSE,COLABCLOUD.BO
+542905.BO,Hindware Home Innovation Limit,BSE,HINDWAREAP.BO
 542909.BO,Edelweiss Mutual Fund,BSE,EBBETF0430.BO
 542918.BO,Gian Life Care Limited,BSE,GIANLIFE.BO
 542921.BO,ICICI Prudential Mutual Fund,BSE,MIDCAPIETF.BO
@@ -2417,6 +2417,7 @@ ARCHIDPLY.NS,Archidply Industries Limited,NSE,ARCHIDPLY.NS
 ARCHIES.NS,Archies Limited,NSE,ARCHIES.NS
 ARCIL.NS,Asset Reconstruction Company (India) Limited,NSE,ARCIL.NS
 ARCL.NS,ARCL Organics Limited,NSE,ARCL.NS
+ARCOTECH.NS,Arcotech Limited,NSE,ARCOTECH.NS
 ARDEE.NS,Ardee Industries Limited,NSE,ARDEE.NS
 ARE&M.NS,Amara Raja Energy & Mobility Limited,NSE,ARE&M.NS
 ARENTERP.NS,Rajdarshan Industries Limited,NSE,ARENTERP.NS
@@ -2632,7 +2633,6 @@ BOHRAIND.NS,Bohra Industries Limited,NSE,BOHRAIND.NS
 BOMDYEING.NS,Bombay Dyeing & Mfg Company Limited,NSE,BOMDYEING.NS
 BONDADA.NS,Bondada Engineering Limited,NSE,BONDADA.NS
 BONFIG.NS,Bonfiglioli Transmissions Limited,NSE,BONFIG.NS
-BONLON-RE.NS,Bonlon Industries Limited-RE,NSE,BONLON-RE.NS
 BONLON.NS,Bonlon Industries Limited,NSE,BONLON.NS
 BORANA.NS,Borana Weaves Limited,NSE,BORANA.NS
 BOROLTD.NS,Borosil Limited,NSE,BOROLTD.NS
@@ -3147,6 +3147,7 @@ GUJAPOLLO.NS,Gujarat Apollo Industries Limited,NSE,GUJAPOLLO.NS
 GUJENERGY.NS,GUJARAT ENERGY LIMITED,NSE,GUJENERGY.NS
 GUJRAFFIA.NS,Gujarat Raffia Industries Limited,NSE,GUJRAFFIA.NS
 GUJTHEM.NS,Gujarat Themis Biosyn Limited,NSE,GUJTHEM.NS
+GUJVICTORY.NS,Gujarat Victory Forgings Limited,NSE,GUJVICTORY.NS
 GULFOILLUB.NS,Gulf Oil Lubricants India Limited,NSE,GULFOILLUB.NS
 GULFPETRO.NS,GP Petroleums Limited,NSE,GULFPETRO.NS
 GULPOLY.NS,Gulshan Polyols Limited,NSE,GULPOLY.NS
@@ -3218,7 +3219,6 @@ HINDCOPPER.NS,Hindustan Copper Limited,NSE,HINDCOPPER.NS
 HINDOILEXP.NS,Hindustan Oil Exploration Company Limited,NSE,HINDOILEXP.NS
 HINDPETRO.NS,Hindustan Petroleum Corporation Limited,NSE,HINDPETRO.NS
 HINDUNILVR.NS,Hindustan Unilever Limited,NSE,HINDUNILVR.NS
-HINDWAREAP.NS,Hindware Home Innovation Limited,NSE,HINDWAREAP.NS
 HINDZINC.NS,Hindustan Zinc Limited,NSE,HINDZINC.NS
 HIRECT.NS,Hirect Limited,NSE,HIRECT.NS
 HISARMETAL.NS,Hisar Metal Industries Limited,NSE,HISARMETAL.NS
@@ -3285,6 +3285,7 @@ IMFA.NS,Indian Metals & Ferro Alloys Limited,NSE,IMFA.NS
 IMPAL.NS,India Motor Parts and Accessories Limited,NSE,IMPAL.NS
 IMPEXFERRO.NS,Impex Ferro Tech Limited,NSE,IMPEXFERRO.NS
 INA.NS,Insolation Energy Limited,NSE,INA.NS
+INCRDFIN.NS,InCred Holdings Limited,NSE,INCRDFIN.NS
 INCREDIBLE.NS,INCREDIBLE INDUSTRIES LIMITED,NSE,INCREDIBLE.NS
 INDBANK.NS,Indbank Merchant Banking Services Limited,NSE,INDBANK.NS
 INDGN.NS,Indegene Limited,NSE,INDGN.NS
@@ -3332,6 +3333,7 @@ INOXINDIA.NS,INOX India Limited,NSE,INOXINDIA.NS
 INOXWIND.NS,Inox Wind Limited,NSE,INOXWIND.NS
 INSECTICID.NS,Insecticides (India) Limited,NSE,INSECTICID.NS
 INSPIRISYS.NS,Inspirisys Solutions Limited,NSE,INSPIRISYS.NS
+INTEGRIS.NS,Integris Medtech Limited,NSE,INTEGRIS.NS
 INTELLECT.NS,Intellect Design Arena Limited,NSE,INTELLECT.NS
 INTENTECH.NS,Intense Technologies Limited,NSE,INTENTECH.NS
 INTERARCH.NS,Interarch Building Solutions Limited,NSE,INTERARCH.NS
@@ -3702,6 +3704,7 @@ MEDICO.NS,Medico Remedies Limited,NSE,MEDICO.NS
 MEDPLUS.NS,Medplus Health Services Limited,NSE,MEDPLUS.NS
 MEESHO.NS,Meesho Limited,NSE,MEESHO.NS
 MEGASTAR.NS,Megastar Foods Limited,NSE,MEGASTAR.NS
+MEHTAHITEC.NS,Mehta Hitech Industries Limited,NSE,MEHTAHITEC.NS
 MEIL.NS,Mangal Electrical Industries Limited,NSE,MEIL.NS
 MELSTAR.NS,Melstar Information Technologies Limited,NSE,MELSTAR.NS
 MENNPIS.NS,Menon Pistons Limited,NSE,MENNPIS.NS
@@ -3722,6 +3725,7 @@ MICEL.NS,MIC Electronics Limited,NSE,MICEL.NS
 MIDHANI.NS,Mishra Dhatu Nigam Limited,NSE,MIDHANI.NS
 MIDWESTLTD.NS,Midwest Limited,NSE,MIDWESTLTD.NS
 MIIL.NS,Meghna Infracon Infrastructure Limited,NSE,MIIL.NS
+MILEGEARS.NS,Milestone Gears Limited,NSE,MILEGEARS.NS
 MILKYMIST.NS,Milky Mist Dairy Food Limited,NSE,MILKYMIST.NS
 MINALIND.NS,Minal Industries Limited,NSE,MINALIND.NS
 MINDACORP.NS,Minda Corporation Limited,NSE,MINDACORP.NS
@@ -3729,7 +3733,6 @@ MINDTECK.NS,Mindteck (India) Limited,NSE,MINDTECK.NS
 MIRZAINT.NS,Mirza International Limited,NSE,MIRZAINT.NS
 MITCON.NS,MITCON Consultancy & Engineering Services Limited,NSE,MITCON.NS
 MITSU.NS,Mitsu Chem Plast Limited,NSE,MITSU.NS
-MITTAL.NS,Mittal Life Style Limited,NSE,MITTAL.NS
 MKEXIM.NS,M.K. Exim (India) Limited,NSE,MKEXIM.NS
 MKJEWELS.NS,M. K. Sons Fine Jewels Limited,NSE,MKJEWELS.NS
 MKPL.NS,M K Proteins Limited,NSE,MKPL.NS
@@ -4551,6 +4554,7 @@ TAKE.NS,TAKE Limited,NSE,TAKE.NS
 TALBROAUTO.NS,Talbros Automotive Components Limited,NSE,TALBROAUTO.NS
 TAMBOLIIN.NS,Tamboli Industries Limited,NSE,TAMBOLIIN.NS
 TANAA.NS,Taneja Aerospace & Aviation Limited,NSE,TANAA.NS
+TANFACIND.NS,Tanfac Industries Limited,NSE,TANFACIND.NS
 TANLA.NS,Tanla Platforms Limited,NSE,TANLA.NS
 TARACHAND.NS,Tara Chand InfraLogistic Solutions Limited,NSE,TARACHAND.NS
 TARAPUR.NS,Tarapur Transformers Limited,NSE,TARAPUR.NS
@@ -4612,6 +4616,7 @@ THOMASCOTT.NS,Thomas Scott (India) Limited,NSE,THOMASCOTT.NS
 THYROCARE.NS,Thyrocare Technologies Limited,NSE,THYROCARE.NS
 TI.NS,Tilaknagar Industries Limited,NSE,TI.NS
 TICL.NS,Twamev Construction and Infrastructure Limited,NSE,TICL.NS
+TIERAMET.NS,Tieramet Limited,NSE,TIERAMET.NS
 TIGERLOGS.NS,Tiger Logistics (India) Limited,NSE,TIGERLOGS.NS
 TIIL.NS,Technocraft Industries (India) Limited,NSE,TIIL.NS
 TIINDIA.NS,Tube Investments of India Limited,NSE,TIINDIA.NS
@@ -4629,6 +4634,7 @@ TIRUPATIFL.NS,Tirupati Forge Limited,NSE,TIRUPATIFL.NS
 TITAGARH.NS,TITAGARH RAIL SYSTEMS LIMITED,NSE,TITAGARH.NS
 TITAN.NS,Titan Company Limited,NSE,TITAN.NS
 TMB.NS,Tamilnad Mercantile Bank Limited,NSE,TMB.NS
+TMCINDIA.NS,TMC Transformers (India) Limited,NSE,TMCINDIA.NS
 TMCV.NS,Tata Motors Limited,NSE,TMCV.NS
 TMPV.NS,Tata Motors Passenger Vehicles Limited,NSE,TMPV.NS
 TNPETRO.NS,Tamilnadu PetroProducts Limited,NSE,TNPETRO.NS
@@ -4650,6 +4656,7 @@ TRANSPEK.NS,Transpek Industry Limited,NSE,TRANSPEK.NS
 TRANSRAILL.NS,Transrail Lighting Limited,NSE,TRANSRAILL.NS
 TRANSWORLD.NS,TRANSWORLD SHIPPING LINES LIMITED,NSE,TRANSWORLD.NS
 TRAVELFOOD.NS,Travel Food Services Limited,NSE,TRAVELFOOD.NS
+TRAVELPLUS.NS,Travelstack Tech Limited,NSE,TRAVELPLUS.NS
 TREEHOUSE.NS,Tree House Education & Accessories Limited,NSE,TREEHOUSE.NS
 TREJHARA.NS,TREJHARA SOLUTIONS LIMITED,NSE,TREJHARA.NS
 TREL.NS,Transindia Real Estate Limited,NSE,TREL.NS
@@ -4751,6 +4758,7 @@ VENTIVE.NS,Ventive Hospitality Limited,NSE,VENTIVE.NS
 VENUSPIPES.NS,Venus Pipes & Tubes Limited,NSE,VENUSPIPES.NS
 VENUSREM.NS,Venus Remedies Limited,NSE,VENUSREM.NS
 VERANDA.NS,Veranda Learning Solutions Limited,NSE,VERANDA.NS
+VERITASFIN.NS,Veritas Finance Limited,NSE,VERITASFIN.NS
 VERTOZ.NS,Vertoz Limited,NSE,VERTOZ.NS
 VESUVIUS.NS,Vesuvius India Limited,NSE,VESUVIUS.NS
 VETO.NS,Veto Switchgears And Cables Limited,NSE,VETO.NS
