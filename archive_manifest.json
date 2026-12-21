@@ -514,5 +514,11 @@
     "schema_version": 8,
     "n_universe": 4436,
     "n_investable": 2252
+  },
+  {
+    "date": "2026-12-21",
+    "schema_version": 8,
+    "n_universe": 4438,
+    "n_investable": 2256
   }
 ]
